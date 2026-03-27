@@ -1,4 +1,4 @@
-# xplore
+# ai-security-notes
 
 This folder contains my **learning material and concept notes** related to:
 
