@@ -146,3 +146,12 @@ lab/
 feedback_log.csv
 .chromadb_fingerprint.json
 .deepeval/
+
+# -------------------------------------------------------------
+# TERRAFORM
+# -------------------------------------------------------------
+**/.terraform/
+**/terraform.tfstate
+**/terraform.tfstate.backup
+**/terraform.tfvars
+**/*.tfplan
